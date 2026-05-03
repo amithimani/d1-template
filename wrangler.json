@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1-template",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6a7f3781-7d40-4c20-8308-54a17a189693",
+			"database_name": "knowledge_cafe_db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
